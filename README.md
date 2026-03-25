@@ -1,4 +1,4 @@
-# Water Reminder
+# Minimalist Water Reminder
 
 A minimalist desktop app that reminds you to drink water at regular intervals. Lives in the system tray and stays out of your way.
 
