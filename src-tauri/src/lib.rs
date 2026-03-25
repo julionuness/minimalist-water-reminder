@@ -35,7 +35,8 @@ fn setup_tray(app: &tauri::App) -> Result<(), Box<dyn std::error::Error>> {
     let menu = Menu::with_items(app, &[&open_item, &quit_item])?;
 
     let _tray = TrayIconBuilder::new()
-        .icon(tauri::include_image!("icons/icon.png"))
+        .icon(tauri::include_image!("icons/logo.png"))
+        .tooltip("Water Reminder")
         .menu(&menu)
         .on_menu_event(|app, event| match event.id.as_ref() {
             "open" => {

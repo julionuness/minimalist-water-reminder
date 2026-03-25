@@ -129,7 +129,7 @@ export default function App() {
         <div data-tauri-drag-region className="absolute inset-0" />
         {/* Title */}
         <div data-tauri-drag-region className="flex items-center gap-2 flex-1">
-          <img src="/icon.png" alt="logo" className="w-6 h-6 object-contain" draggable={false} />
+          <img src="/logo.png" alt="logo" className="w-10 h-10 object-contain" draggable={false} />
         </div>
         {/* Buttons — z-10 so they're above the drag region */}
         <div className="relative z-10 flex items-center gap-1">
